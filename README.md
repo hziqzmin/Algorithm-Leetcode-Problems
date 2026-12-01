@@ -12,10 +12,10 @@ Repository tracking 28 LeetCode problems across 14 core algorithmic patterns (2 
 
 | Week | Algorithmic Topic | # | Problem | Difficulty | Status | Solution File |
 | :---: | :--- | :---: | :--- | :---: | :---: | :---: |
-| **01** | Arrays & Hashing | 217 | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | Easy | Pending | [Solution](./week-01/0217-contains-duplicate.md) |
-| **01** | Arrays & Hashing | 49 | [Group Anagrams](https://leetcode.com/problems/group-anagrams/) | Medium | Pending | [Solution](./week-01/0049-group-anagrams.md) |
-| **02** | Two Pointers | 125 | [Valid Palindrome](https://leetcode.com/problems/valid-palindrome/) | Easy | Pending | [Solution](./week-02/0125-valid-palindrome.md) |
-| **02** | Two Pointers | 167 | [Two Sum II - Input Array Is Sorted](https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/) | Medium | Pending | [Solution](./week-02/0167-two-sum-ii.md) |
+| **01** | Arrays & Hashing | 217 | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | Easy | Done | [Solution](./week-01/0217-contains-duplicate.md) |
+| **01** | Arrays & Hashing | 49 | [Group Anagrams](https://leetcode.com/problems/group-anagrams/) | Medium | Done | [Solution](./week-01/0049-group-anagrams.md) |
+| **02** | Two Pointers | 125 | [Valid Palindrome](https://leetcode.com/problems/valid-palindrome/) | Easy | Done | [Solution](./week-02/0125-valid-palindrome.md) |
+| **02** | Two Pointers | 167 | [Two Sum II - Input Array Is Sorted](https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/) | Medium | Done | [Solution](./week-02/0167-two-sum-ii.md) |
 | **03** | Sliding Window | 121 | [Best Time to Buy and Sell Stock](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/) | Easy | Pending | [Solution](./week-03/0121-best-time-to-buy-and-sell-stock.md) |
 | **03** | Sliding Window | 3 | [Longest Substring Without Repeating Characters](https://leetcode.com/problems/longest-substring-without-repeating-characters/) | Medium | Pending | [Solution](./week-03/0003-longest-substring-without-repeating-characters.md) |
 | **04** | Stack & Monotonic Stack | 20 | [Valid Parentheses](https://leetcode.com/problems/valid-parentheses/) | Easy | Pending | [Solution](./week-04/0020-valid-parentheses.md) |
